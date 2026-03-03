@@ -4,11 +4,12 @@
   "type": "dream",
   "dreamTalk": "Black Hole.jpeg",
   "liminalWebRelationships": [
-    "a4c65d12-e473-418c-994f-3bd735d434c4",
     "020f866c-5409-4dd9-803c-65399e5830cd",
     "8803c576-5b33-4967-abdd-463e2eda7fa0",
-    "2db129d9-2aea-4a0b-88c5-2d9d53ee425c"
+    "2db129d9-2aea-4a0b-88c5-2d9d53ee425c",
+    "a4c65d12-e473-418c-994f-3bd735d434c4"
   ],
   "submodules": [],
-  "supermodules": []
+  "supermodules": [],
+  "radicleId": "rad:z2KWkLyACv7ycuZva8C5NFo1m9EGC"
 }

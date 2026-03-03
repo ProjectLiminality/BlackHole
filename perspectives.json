@@ -1,0 +1,18 @@
+{
+  "perspectives": [
+    {
+      "uuid": "4f3b7d77-6209-4eac-9852-f57009d13ac0",
+      "sourceAudioPath": "AlbertEinstein/conversations/conversation-2025-10-25-14-53.mp3",
+      "startTime": 19,
+      "endTime": 42,
+      "transcript": "\"So everyone knows you for being a brilliant physicist. You laid the groundwork for our understanding of black holes for example and so much more. Effect and many, many achievements. So let's talk about that a bit. [Black Hole invoked] So that's what a black hole looks like.\"",
+      "conversationDate": "2025-10-25T13:53:02.240Z",
+      "participants": [
+        "Albert Einstein",
+        "Me"
+      ],
+      "dreamerNodeId": "a4c65d12-e473-418c-994f-3bd735d434c4",
+      "dreamerNodeName": "Albert Einstein"
+    }
+  ]
+}
